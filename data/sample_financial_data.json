@@ -1,0 +1,89 @@
+{
+  "user_id": "user_demo_001",
+  "last_updated": "2025-03-15T10:00:00Z",
+  "profile": {
+    "age": 32,
+    "income_monthly": 85000,
+    "occupation": "Software Engineer",
+    "financial_goals": [
+      "Emergency fund of 6 months expenses",
+      "Retirement corpus by 55",
+      "Down payment for home in 3 years"
+    ]
+  },
+  "assets": {
+    "bank_accounts": [
+      {
+        "name": "HDFC Savings",
+        "balance": 185000,
+        "currency": "INR",
+        "account_type": "savings"
+      },
+      {
+        "name": "ICICI Salary",
+        "balance": 45000,
+        "currency": "INR",
+        "account_type": "salary"
+      }
+    ],
+    "investments": [
+      {
+        "name": "Axis Bluechip MF",
+        "type": "mutual_fund",
+        "current_value": 320000,
+        "invested_amount": 280000,
+        "returns_pct": 14.3
+      },
+      {
+        "name": "PPF",
+        "type": "fd",
+        "current_value": 450000,
+        "invested_amount": 400000,
+        "returns_pct": 7.1
+      },
+      {
+        "name": "SIP - Index Fund",
+        "type": "mutual_fund",
+        "current_value": 125000,
+        "invested_amount": 110000,
+        "returns_pct": 13.6
+      }
+    ],
+    "epf": {
+      "employee_contribution": 10200,
+      "employer_contribution": 10200,
+      "total_balance": 680000,
+      "interest_rate": 8.25
+    },
+    "real_estate": []
+  },
+  "liabilities": {
+    "loans": [
+      {
+        "name": "Car Loan",
+        "outstanding_amount": 280000,
+        "emi": 8500,
+        "interest_rate": 9.5,
+        "tenure_months": 36
+      }
+    ],
+    "credit_cards": [
+      {
+        "name": "HDFC Regalia",
+        "outstanding_balance": 15000,
+        "credit_limit": 200000,
+        "minimum_due": 750
+      }
+    ]
+  },
+  "credit_score": {
+    "score": 762,
+    "provider": "CIBIL",
+    "last_checked": "2025-01-15"
+  },
+  "cash_flow": {
+    "monthly_income": 85000,
+    "monthly_expenses": 52000,
+    "savings_rate": 0.39
+  }
+}

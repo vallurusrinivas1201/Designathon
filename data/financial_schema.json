@@ -1,0 +1,116 @@
+{
+  "$schema": "http://json-schema.org/draft-07/schema#",
+  "title": "Personal Finance Data Schema",
+  "description": "MCP-compatible structured financial data for AI analysis",
+  "type": "object",
+  "required": ["user_id", "last_updated", "profile"],
+  "properties": {
+    "user_id": { "type": "string", "description": "Unique user identifier" },
+    "last_updated": { "type": "string", "format": "date-time" },
+    "profile": {
+      "type": "object",
+      "properties": {
+        "age": { "type": "integer" },
+        "income_monthly": { "type": "number" },
+        "occupation": { "type": "string" },
+        "financial_goals": { "type": "array", "items": { "type": "string" } }
+      }
+    },
+    "assets": {
+      "type": "object",
+      "properties": {
+        "bank_accounts": {
+          "type": "array",
+          "items": {
+            "type": "object",
+            "properties": {
+              "name": { "type": "string" },
+              "balance": { "type": "number" },
+              "currency": { "type": "string", "default": "INR" },
+              "account_type": { "type": "string", "enum": ["savings", "current", "salary"] }
+            }
+          }
+        },
+        "investments": {
+          "type": "array",
+          "items": {
+            "type": "object",
+            "properties": {
+              "name": { "type": "string" },
+              "type": { "type": "string", "enum": ["mutual_fund", "stocks", "bonds", "fd", "gold"] },
+              "current_value": { "type": "number" },
+              "invested_amount": { "type": "number" },
+              "returns_pct": { "type": "number" }
+            }
+          }
+        },
+        "epf": {
+          "type": "object",
+          "properties": {
+            "employee_contribution": { "type": "number" },
+            "employer_contribution": { "type": "number" },
+            "total_balance": { "type": "number" },
+            "interest_rate": { "type": "number" }
+          }
+        },
+        "real_estate": {
+          "type": "array",
+          "items": {
+            "type": "object",
+            "properties": {
+              "property_type": { "type": "string" },
+              "market_value": { "type": "number" },
+              "owned_percentage": { "type": "number" }
+            }
+          }
+        }
+      }
+    },
+    "liabilities": {
+      "type": "object",
+      "properties": {
+        "loans": {
+          "type": "array",
+          "items": {
+            "type": "object",
+            "properties": {
+              "name": { "type": "string" },
+              "outstanding_amount": { "type": "number" },
+              "emi": { "type": "number" },
+              "interest_rate": { "type": "number" },
+              "tenure_months": { "type": "integer" }
+            }
+          }
+        },
+        "credit_cards": {
+          "type": "array",
+          "items": {
+            "type": "object",
+            "properties": {
+              "name": { "type": "string" },
+              "outstanding_balance": { "type": "number" },
+              "credit_limit": { "type": "number" },
+              "minimum_due": { "type": "number" }
+            }
+          }
+        }
+      }
+    },
+    "credit_score": {
+      "type": "object",
+      "properties": {
+        "score": { "type": "integer" },
+        "provider": { "type": "string" },
+        "last_checked": { "type": "string", "format": "date" }
+      }
+    },
+    "cash_flow": {
+      "type": "object",
+      "properties": {
+        "monthly_income": { "type": "number" },
+        "monthly_expenses": { "type": "number" },
+        "savings_rate": { "type": "number" }
+      }
+    }
+  }
+}
